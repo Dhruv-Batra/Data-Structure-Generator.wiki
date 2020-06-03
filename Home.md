@@ -1,7 +1,6 @@
 Welcome to the Data-Structure-Generator wiki!
 Data Structure Generator was created by Dhruv Batra and Nathan Goldberg
 
-![](https://imgur.com/gallery/zIocRl6)
 [Overview Video](https://youtu.be/iwHnadjMtM8)
 
 Convert data into data structures to save the hassle of typing and formatting | Educational tool for teachers that easily generates custom Java Labs based on custom inputs to prevent cheating
@@ -30,4 +29,15 @@ After the parameters have input/are selected, the generator outputs code.
 ![](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/054/741/datas/gallery.jpg)
 If the code is too long for the output box, click the "Expand" button for a full view.
 
+![](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/054/742/datas/gallery.jpg)
+Clicking the "Export as .txt file" button will write a file with the generated code.
+
+![](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/054/743/datas/gallery.jpg)
+The output box notifies you when the file is written, and where you can find it on your computer.
+
+![](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/054/745/datas/gallery.jpg)
+You can create a lab for students to become more familiar with the selected data structure by clicking the "Generate Custom Lab" button.
+
+![](https://challengepost-s3-challengepost.netdna-ssl.com/photos/production/software_photos/001/054/744/datas/gallery.jpg)
+The output box notifies you when the file is written, and where it can be found on your computer.
 
